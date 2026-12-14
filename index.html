@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body{
+          background-color: blanchedalmond;
+        }
+        .d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom{
+            background-color: aquamarine;
+        }
+        nav{
+            position: relative;
+            
+        }
+        .image{
+            display: grid;
+            grid-template-columns: auto auto ;
+            gap:20px;
+            object-fit: cover;
+        }
+        .grid{
+            display:grid;
+            grid-template-columns: auto auto;
+            gap:50px;
+            width: 20%;
+            height: 20px;
+        }
+        h1{
+          margin-top:0;
+          margin-bottom: 20px;
+        }
+        ul{
+          margin-top:auto
+        }
+        .food-img{
+          width:100%;
+          height :250px;
+          object-fit:cover;
+          border-radius: 50px;
+          transition: 0.5s;
+        }
+        .image{
+           background-color: blanchedalmond;
+           padding: 50px;
+           border-radius: 12px;
+        }
+        header{
+          background-color: rgba(140, 78, 109, 0.366);
+          padding: 10px 30px;
+          
+        }
+        header h1{
+          margin:0;
+          font-size:40px;
+          color: white;
+        }
+        .nav-link{
+         color:red!important;
+         font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+         font-size: larger;
+        }
+        .nav{
+          position:sticky;
+          margin-top: 0;
+          z-index:1000;
+          background-color: blanchedalmond;
+          display: flex;
+          justify-content: right;
+        }
+        .food-img:hover{
+              box-shadow: 0 8px 20px black;
+              transform: scaleX(1.05);
+              filter: brightness(150%);
+        }
+        .btn{
+          width:auto;
+        }
+        section .display-4{
+             font-weight: 1000;
+        }
+        section h2{
+          color: red;
+          margin-left: 30px;
+          font-size: xx-large;
+        }
+        section ul{
+          margin-left: 60px;
+          font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+          font-size: x-large;
+          
+        }
+        #menu{
+          display:flex;
+          justify-content:space-around;
+          padding: 50px;
+          row-gap: 50px;
+        }
+        #menu ul{
+          line-height: 70px;
+          font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+          color: rgb(251, 253, 252);
+        }
+        #menu{
+          background-image: url("https://img.magnific.com/premium-photo/delicious-burger-red-background_960396-604268.jpg?semt=ais_hybrid&w=740&q=80");
+          background-size: cover;
+        
+        }
+        ul h1{
+          color: black;
+        }
+        ul i{
+          color: rgb(204, 210, 21);
+        }
+        .row{
+          margin-top: 50px;
+        }
+        .card{
+          border-radius: 50px;
+          background-color: aqua;
+          box-shadow: 5px 4px 4px 3px;
+          transition: 0.5s;
+        
+        }
+        .card{
+          width: 600px;
+          height: 420px;
+        }
+        .card img{
+          width: 100%;
+          height: 220px;
+          object-fit: cover;
+          display: block;
+        }
+        .col img{
+          position: relative;
+          width: 100%;
+          height: 220px;
+          border-radius: 20%;
+        }
+        .dark-mode{
+          background-color: #222;
+          color:aliceblue;
+        }
+
+        
+       
+        
+
+        
+    </style>
+    
+</head>
+<body>
+    <header>
+        <div class="container-fluid p-3 mb-2 text-white">
+    <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
+        <img src="https://www.am-squared.com/images/logo%403x.png?crc=499506941" width="200px" height="80px" class="img-fluid">
+      <a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-dark text-decoration-none">
+        <svg class="bi me-2" width="40" height="32"><use xlink:href="#bootstrap"/></svg>
+        <center id="name"><h1><i>RESTAURANT🥇</i></h1></center>
+        </div>
+      </a>
+                 
+
+
+    </header>
+  </header>
+    <ul class="nav ms-auto sticky-sm-top">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="index.html">🏠HOME</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#combo">🍲COMBOS</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../frontend project/menu.html">🍱MENU</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="delivery.html">🚚DELIVERY</a>
+  </li>
+   
+  <li class="nav-item">
+    <a class="nav-link" href="location.html">🌐LOCATON</a>
+  </li>
+ 
+</ul>
+    
+</div>
+<div>
+  <button class="btn btn-outline-dark me-2" onclick="toggleTheme()">🌙</button>
+  <script>
+    function toggleTheme() {
+    document.body.classList.toggle("dark-mode");
+}
+  </script>
+</div>
+
+    <div class="container my-5">
+    <div class="row align-items-center">
+      
+         <h1 class="display-4 fw-bold lh-1"><i>RESTAURANT IN SALEM🍽️</i></h1>
+        <p class="lead">"Welcome to Restaurant in Salem, where delicious food meets a warm and friendly atmosphere. We serve freshly prepared dishes made with quality ingredients, offering a perfect blend of taste, freshness, and excellent service. Whether you're dining with family or friends, we make every meal a memorable experience."</p>
+        <button class="btn btn-outline-danger me-2" onclick="OrderNow()">Order now</button>
+        <div class="d-grid gap-2 d-md-flex justify-content-md-start mb-4 mb-lg-3">
+        <div class="image ">
+            <img src="https://img.magnific.com/free-photo/top-view-fast-food-mix-mozzarella-sticks-club-sandwich-hamburger-mushroom-pizza-caesar-shrimp-salad-french-fries-ketchup-mayo-cheese-sauces-table_141793-3998.jpg?semt=ais_test_b&w=740&q=80 " class="img-fluid food-img" alt="..." >
+    <img src="https://t4.ftcdn.net/jpg/00/49/38/95/360_F_49389597_6VboA8kRehV5naoKBLlvdeyf3Y8vclSZ.jpg" class="img-fluid food-img" alt="...">
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/048/341/350/small/among-the-spiciest-non-vegetarian-foods-is-tandoori-chicken-photo.jpg" class="img-fluid food-img">
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/029/858/402/small/of-tandoori-chicken-as-a-dish-in-a-high-end-restaurant-generative-ai-photo.jpg" class="img-fluid food-img">
+    
+        </div>
+        </div>
+      </div>
+      <div class="col-lg-4 offset-lg-1 p-0 overflow-hidden shadow-lg">
+          <img class="rounded-lg-3" src="bootstrap-docs.png" alt="" width="720">
+          
+      </div>
+      <section>
+<div>
+<div class="row row-cols-1 row-cols-md-2 g-4"id="combo">
+  <div class="col">
+    <div class="card" >
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/065/633/509/small/burger-fries-pizza-and-milkshake-creating-unhealthy-meal-combination-photo.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title"><b>COMBO OFFERS<i class="bi bi-check-square-fill"></i></b></h5>
+        <p class="card-text"><b>Veg buger + French fries + coke </b><h1>₹250</h1></p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="https://freepngimg.com/save/152997-food-junk-combo-free-png-hq/512x424" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">COMBO OFFERS</h5>
+        <p class="card-text">4x Burger + 4x French fries + 4x Coke <h1>₹899</h1></p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="https://png.pngtree.com/png-vector/20260328/ourmid/pngtree-delicious-fast-food-combo-burger-slice-pizza-and-cold-drink-for-png-image_19007465.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">COMBO OFFERS</h5>
+        <p class="card-text"><b>Veg buger + pizza + coke </b><h1>₹350</h1>.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1aSZorgQx0ikF2c5Np5Zbbs8WRG7vTlPBEMlkzasO7g&s=10" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">COMBO OFFERS</h5>
+        <p class="card-text"><b>Veg buger + French fries + coke + Chicken lollipop </b><h1>₹650</h1></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+    </div>
+  </div>
+ </div>
+    </div>
+  </div>
+</div>
+
+</div>
+<footer>
+    <footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <!-- About -->
+        <div class="col-md-4">
+          <h5 class="fw-bold mb-3"><i class="bi bi-cup-hot-fill text-warning me-2"></i>Am&sup2; Restaurant</h5>
+          <p class="text-light opacity-75">
+            Dedicated to providing quality foods, hygiene foods, and tasty foods.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-4">
+          <h5 class="fw-bold mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="" class="text-light text-decoration-none opacity-75 d-block mb-1"><i class="bi bi-chevron-right me-1"></i>Home</a></li>
+            <li><a href="#food" class="text-light text-decoration-none opacity-75 d-block mb-1"><i class="bi bi-chevron-right me-1"></i>Food</a></li>
+            <li><a href="#food" class="text-light text-decoration-none opacity-75 d-block mb-1"><i class="bi bi-chevron-right me-1"></i>Menu</a></li>
+          </ul>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="col-md-4">
+          <h5 class="fw-bold mb-3">Connect With Us</h5>
+          <div class="d-flex gap-3">
+            <a href="" class="text-white fs-4"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white fs-4"><i class="bi bi-map"></i><p></p></a>
+
+          </div>
+        </div>
+      </div>
+      <script>
+        document.title="AM square Restaurant"
+        
+
+        function OrderNow(){
+          let confirmOrder=confirm("Do you want to a Order now?");
+          if(confirmOrder){
+          window.location.href="order.html";}
+        }
+        function viewmenu(){
+          window.location.href="../html/menu.html";
+        }
+
+        
+      </script>
+  </footer>
+  
+</body>
+</html>
